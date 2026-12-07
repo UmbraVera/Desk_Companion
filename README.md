@@ -22,6 +22,9 @@ First, Connect the ESP32 to WI-FI (I'll share a demo video). Then choose a name 
   **Capacitors:** keep power stable
 ## BOM
 https://docs.google.com/spreadsheets/d/1mnv_t4YmRp1FZqLc-cyTeb3BBjf0xJZhD1Qg3oYomuo/edit?usp=sharing
+## CAD
+https://cad.onshape.com/documents/8490c426d91df71f360da191/w/1b6f2b55040e1650ef0b4ee8/e/9d2f88ac82435cbcdc40fec4?renderMode=0&uiState=6b172f00ae5a9f8444f7856d
+
 ## IMAGES
  **PCB**
 
