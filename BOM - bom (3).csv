@@ -1,0 +1,23 @@
+Item ,Qty,Description ,Est. unit price (USD),Link
+ESP32-S3-DevKitC-1 (N16R8),1,"N16R8, 44 pins, pins soldered, rows 25.4 mm apart",$18.49,https://www.jumia.ma/generic-esp32-s3-n16r8-devkitc-avec-kit-de-10-fils-kit-dapprentissage-et-de-developpement-pour-debutants-carte-de-developpement-esp32-education-robotique-pas-un-jouet-style-aleatoire-67995063.html?srsltid=AYCX9vLWJZH7ie7XfAiKVKl4hUHTayYEy1VwiyofpPBfMNwKgdoXEVr2
+INMP441 microphone,1,"Original chip, pins soldered",$5.90,https://shop4makers.com/produit/microphone-mems-omnidirectionnel-inmp441/
+MAX98357A amplifier,1,"I2S, 7 pins, 2.5–5.5V",$5.90,https://shop4makers.com/produit/amplificateur-classe-d-i2s-mono-max98357a/
+Speaker 28mm 4Ω 3W,1,"28 mm, 4Ω, 3W, with connector",$2.95,https://shop4makers.com/produit/haut-parleur-3w-4r/
+"LCD TFT 240 x 320 SPI 2,4 pouces tactile",1,"240×240, SPI, 7 pins",$19.67,https://shop4makers.com/produit/lcd-tft-240-x-320-spi/
+TP4056 USB-C charger,1,"USB-C, with protection, 1A",$1.47,https://shop4makers.com/produit/chargeur-batterie-18650-tp4056-with-protection/
+AP2112K-3.3 regulator,1,"3.3V, SOT-23-5",$6.00,https://djenni.ma/product/regulateurs-de-tension-lineaires-600ma-1-2v-5-5v/
+LiPo battery 3.7V 1000mAh,1,"503450, JST PH 2.0 plug",$6.88,https://a2itronic.ma/product/3-7v-1000-mah-batterie-lithium-polymer/
+"JST PH 2.0 socket, 2-pin",1,"Straight, through-hole",$0.20,https://shop4makers.com/produit/connecteur-ph2-0-2p-8p/
+Push buttons 6×6mm,2,"4 pins, through-hole",$0.10,https://shop4makers.com/produit/bouton-poussoir/
+Slide switch SS12F44,1,"SPDT, 3 pins, through-hole",$0.15,https://www.moussasoft.com/produit/interrupteur-coulissant-2-positions/
+Female header 40,1,2.54 mm pitch,$4.00,https://www.moussasoft.com/produit/rangee-40-pins-a-2-54-mm-femelle/
+Capacitor 100nF (0805),1,"50V, X7R. Pack of 5 (3 used)",$0.74,https://shoppingmaroc.net/condensateurs/717-condensateur-smd-0805-100nf-10pourcent-50v.html?srsltid=AYCX9vLEj-8fB3KWo_-DmFqmorQZB_02Eex_23tgSOGvrBHcaxDTMrr7
+Capacitor 10µF (0805),1,"25V, X7R. Pack of 5 (1 used)",$0.74,https://shoppingmaroc.net/condensateurs/711-condensateur-smd-0805-10nf-10pourcent-50v.html
+Capacitor 1µF (0805),1,"25V, X7R. Pack of 5 (2 used)",$0.03,https://shoppingmaroc.net/condensateurs/718-condensateur-smd-0805-1uf-10pourcent-50v.html
+M3 brass standoffs 11mm + screws,4,"M3, 10 mm, with screws ",$0.29,https://shop4makers.com/produit/entretoise-male-femelle-en-cuivre/
+M3 Nuts,1,M3 nuts Pack of 10 (4 used),$0.39,https://shop4makers.com/produit/ecrou-simple-m3-10pcs/
+"Jumper wires, male-to-female",2,10 cm. Pack of 10 i need 2 packs,$0.98,https://shop4makers.com/produit/cables-male-femelle-10-cables/
+Custom PCB (JLCPCB),1,"2 layers, 70.5 × 96.5 mm, 1.6 mm, purple. 5 boards, 1 used",$3.93,https://cart.jlcpcb.com/quote?spm=jlcpcb.Public.2006
+PCB shipping (JLCPCB),,The pcb should be shipped to morocco,$41.16,
+3d printing,,,$45.23,https://madebyslowy.ma/impression-3d/?gad_source=1&gad_campaignid=24575215400&gbraid=0AAAABFTFpxzBeNgqhUDz8o0pYGYh_jrVe&gclid=CjwKCAiAoL_YBhAnEiwADSU8EvH9iuusLvXEeVioxM-cuxxMog4PzMT5ZLQDOak3SSHLeWrDPrQr9xoCW7cQAvD_BwE
+Total in MAD,,,$165.20,
